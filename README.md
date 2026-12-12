@@ -1,16 +1,23 @@
-# touch_n_dine
+# Touch N Dine
 
-A new Flutter project.
+A Flutter dining app concept with customer and administrative views, including login, home, branch-admin, and admin screens.
 
-## Getting Started
+## Highlights
 
-This project is a starting point for a Flutter application.
+- Customer and admin-oriented navigation
+- Local storage setup using GetStorage and shared preferences
+- Flutter interface assets
 
-A few resources to get you started if this is your first Flutter project:
+## Tech stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter and Dart
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run locally
+
+1. Install the [Flutter SDK](https://docs.flutter.dev/get-started/install).
+2. Run `flutter pub get` in the project directory.
+3. Run `flutter run` with an emulator or device available.
+
+## Project notes
+
+This repository contains the mobile app project; no production backend configuration is documented here.
